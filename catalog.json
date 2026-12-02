@@ -1,8 +1,27 @@
 {
-  "version": "2026-12-02T05:15:21.655Z",
+  "version": "2026-12-02T06:57:10.653Z",
   "weapons": {
-    "aiyintangku": {
+    "21guanjun": {
       "index": 0,
+      "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/21guanjun/21guanjun-icon.png",
+      "audioUrls": [
+        "https://MinimumBubble11.github.io/Heihade_music/21guanjun/21guanjun-audio-1.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/21guanjun/21guanjun-audio-2.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/21guanjun/21guanjun-audio-3.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/21guanjun/21guanjun-audio-4.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/21guanjun/21guanjun-audio-5.mp3"
+      ],
+      "name": "21冠军",
+      "description": "我们是冠军！",
+      "category": "武器",
+      "author": "热心网友",
+      "vibrationDuration": 0,
+      "debounceTime": 0,
+      "playMode": 1,
+      "isVip": false
+    },
+    "aiyintangku": {
+      "index": 1,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/aiyintangku/aiyintangku-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/aiyintangku/aiyintangku-audio-1.mp3"
@@ -17,7 +36,7 @@
       "isVip": false
     },
     "aiyintangxiao": {
-      "index": 1,
+      "index": 2,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/aiyintangxiao/aiyintangxiao-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/aiyintangxiao/aiyintangxiao-audio-1.mp3"
@@ -32,7 +51,7 @@
       "isVip": false
     },
     "ak47": {
-      "index": 2,
+      "index": 3,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/ak47/ak47-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ak47/ak47-audio-1.mp3",
@@ -48,7 +67,7 @@
       "isVip": false
     },
     "aminusi": {
-      "index": 3,
+      "index": 4,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/aminusi/aminusi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/aminusi/aminusi-audio-1.mp3"
@@ -63,7 +82,7 @@
       "isVip": false
     },
     "amtls": {
-      "index": 4,
+      "index": 5,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/amtls/amtls-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/amtls/amtls-audio-1.mp3",
@@ -79,7 +98,7 @@
       "isVip": false
     },
     "anyu": {
-      "index": 5,
+      "index": 6,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/anyu/anyu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/anyu/anyu-audio-1.mp3",
@@ -100,7 +119,7 @@
       "isVip": false
     },
     "asls": {
-      "index": 6,
+      "index": 7,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/asls/asls-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/asls/asls-audio-1.mp3",
@@ -116,7 +135,7 @@
       "isVip": false
     },
     "awm": {
-      "index": 7,
+      "index": 8,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/awm/awm-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/awm/awm-audio.mp3"
@@ -131,7 +150,7 @@
       "isVip": false
     },
     "axiga": {
-      "index": 8,
+      "index": 9,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/axiga/axiga-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/axiga/axiga-audio-1.mp3",
@@ -147,7 +166,7 @@
       "isVip": false
     },
     "aywq": {
-      "index": 9,
+      "index": 10,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/aywq/aywq-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/aywq/aywq-audio.mp3"
@@ -162,7 +181,7 @@
       "isVip": false
     },
     "baonengqi": {
-      "index": 10,
+      "index": 11,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/baonengqi/baonengqi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/baonengqi/baonengqi-audio.mp3"
@@ -177,7 +196,7 @@
       "isVip": false
     },
     "bbby": {
-      "index": 11,
+      "index": 12,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bbby/bbby-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bbby/bbby-audio-1.mp3"
@@ -192,7 +211,7 @@
       "isVip": false
     },
     "bbji": {
-      "index": 12,
+      "index": 13,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bbji/bbji-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bbji/bbji-audio-1.mp3"
@@ -207,7 +226,7 @@
       "isVip": false
     },
     "bbkb": {
-      "index": 13,
+      "index": 14,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bbkb/bbkb-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bbkb/bbkb-audio.mp3"
@@ -222,7 +241,7 @@
       "isVip": false
     },
     "bgyl": {
-      "index": 14,
+      "index": 15,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bgyl/bgyl-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bgyl/bgyl-audio-1.mp3"
@@ -237,7 +256,7 @@
       "isVip": false
     },
     "bibilabu": {
-      "index": 15,
+      "index": 16,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bibilabu/bibilabu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bibilabu/bibilabu-audio-1.mp3"
@@ -252,7 +271,7 @@
       "isVip": false
     },
     "bingbingbing": {
-      "index": 16,
+      "index": 17,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bingbingbing/bingbingbing-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bingbingbing/bingbingbing-audio.mp3"
@@ -267,7 +286,7 @@
       "isVip": false
     },
     "bishi": {
-      "index": 17,
+      "index": 18,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bishi/bishi-audio-1.mp3",
@@ -283,7 +302,7 @@
       "isVip": false
     },
     "bojiaman": {
-      "index": 18,
+      "index": 19,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/bojiaman/bojiaman-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bojiaman/bojiaman-audio-1.mp3",
@@ -301,7 +320,7 @@
       "isVip": false
     },
     "boy67": {
-      "index": 19,
+      "index": 20,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/boy67/boy67-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/boy67/boy67-audio-1.mp3"
@@ -316,7 +335,7 @@
       "isVip": false
     },
     "bra": {
-      "index": 20,
+      "index": 21,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/bra/bra-audio.mp3"
@@ -331,7 +350,7 @@
       "isVip": false
     },
     "buqiang": {
-      "index": 21,
+      "index": 22,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/buqiang/buqiang-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/buqiang/buqiang-audio.mp3"
@@ -346,7 +365,7 @@
       "isVip": false
     },
     "ciallo": {
-      "index": 22,
+      "index": 23,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/ciallo/ciallo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ciallo/ciallo-audio-1.mp3"
@@ -361,7 +380,7 @@
       "isVip": false
     },
     "citongwoxin": {
-      "index": 23,
+      "index": 24,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/citongwoxin/citongwoxin-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/citongwoxin/citongwoxin-1-audio-1.mp3"
@@ -376,7 +395,7 @@
       "isVip": false
     },
     "cixizhadan": {
-      "index": 24,
+      "index": 25,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/cixizhadan/cixizhadan-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/cixizhadan/cixizhadan-audio-1.mp3",
@@ -393,7 +412,7 @@
       "isVip": false
     },
     "cqe": {
-      "index": 25,
+      "index": 26,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/cqe/cqe-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/cqe/cqe-audio-1.mp3",
@@ -410,7 +429,7 @@
       "isVip": false
     },
     "cxm": {
-      "index": 26,
+      "index": 27,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/cxm/cxm-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/cxm/cxm-audio-1.mp3"
@@ -425,7 +444,7 @@
       "isVip": false
     },
     "dagou": {
-      "index": 27,
+      "index": 28,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/dagou/dagou-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/dagou/dagou-audio-1.mp3",
@@ -441,7 +460,7 @@
       "isVip": false
     },
     "daitu": {
-      "index": 28,
+      "index": 29,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/daitu/daitu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/daitu/daitu-audio-1.mp3"
@@ -456,7 +475,7 @@
       "isVip": false
     },
     "danzifd": {
-      "index": 29,
+      "index": 30,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/danzifd/danzifd-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/danzifd/danzifd-audio-1.mp3"
@@ -471,7 +490,7 @@
       "isVip": false
     },
     "daodun": {
-      "index": 30,
+      "index": 31,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/daodun/daodun-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/daodun/daodun-audio-1.mp3"
@@ -486,7 +505,7 @@
       "isVip": false
     },
     "daxiangjiao": {
-      "index": 31,
+      "index": 32,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/daxiangjiao/daxiangjiao-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/daxiangjiao/daxiangjiao-audio-1.mp3",
@@ -502,7 +521,7 @@
       "isVip": false
     },
     "denglizidawang": {
-      "index": 32,
+      "index": 33,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/denglizidawang/denglizidawang-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/denglizidawang/denglizidawang-audio-1.mp3",
@@ -520,7 +539,7 @@
       "isVip": false
     },
     "dianyao": {
-      "index": 33,
+      "index": 34,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/dianyao/dianyao-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/dianyao/dianyao-audio-1.mp3",
@@ -536,7 +555,7 @@
       "isVip": false
     },
     "dingdongji": {
-      "index": 34,
+      "index": 35,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/dingdongji/dingdongji-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/dingdongji/dingdongji-audio-1.mp3",
@@ -557,7 +576,7 @@
       "isVip": false
     },
     "djyx": {
-      "index": 35,
+      "index": 36,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/djyx/djyx-audio-1.mp3",
@@ -578,7 +597,7 @@
       "isVip": false
     },
     "dpblt": {
-      "index": 36,
+      "index": 37,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/dpblt/dpblt-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/dpblt/dpblt-audio-1.mp3"
@@ -593,7 +612,7 @@
       "isVip": false
     },
     "dream": {
-      "index": 37,
+      "index": 38,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/dream/dream-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/dream/dream-audio-1.mp3"
@@ -608,7 +627,7 @@
       "isVip": false
     },
     "dushen": {
-      "index": 38,
+      "index": 39,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/dushen/dushen-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/dushen/dushen-audio-1.mp3",
@@ -626,7 +645,7 @@
       "isVip": false
     },
     "faaaah": {
-      "index": 39,
+      "index": 40,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/faaaah/faaaah-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/faaaah/faaaah-audio-1.mp3",
@@ -643,7 +662,7 @@
       "isVip": false
     },
     "fanhangdian": {
-      "index": 40,
+      "index": 41,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/fanhangdian/fanhangdian-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/fanhangdian/fanhangdian-audio.mp3"
@@ -658,7 +677,7 @@
       "isVip": false
     },
     "fbiopenthedoor": {
-      "index": 41,
+      "index": 42,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/fbiopenthedoor/fbiopenthedoor-audio.mp3"
@@ -673,7 +692,7 @@
       "isVip": false
     },
     "fuheihui": {
-      "index": 42,
+      "index": 43,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/fuheihui/fuheihui-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/fuheihui/fuheihui-audio.mp3"
@@ -688,7 +707,7 @@
       "isVip": false
     },
     "gada": {
-      "index": 43,
+      "index": 44,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/gada/gada-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/gada/gada-audio-1.mp3"
@@ -703,7 +722,7 @@
       "isVip": false
     },
     "gangguan": {
-      "index": 44,
+      "index": 45,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/gangguan/gangguan-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/gangguan/gangguan-audio-1.mp3"
@@ -718,7 +737,7 @@
       "isVip": false
     },
     "ggdlx": {
-      "index": 45,
+      "index": 46,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/ggdlx/ggdlx-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ggdlx/ggdlx-audio-1.mp3",
@@ -736,7 +755,7 @@
       "isVip": false
     },
     "guantou": {
-      "index": 46,
+      "index": 47,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/guantou/guantou-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/guantou/guantou-audio-1.mp3",
@@ -753,7 +772,7 @@
       "isVip": false
     },
     "haigongniu": {
-      "index": 47,
+      "index": 48,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/haigongniu/haigongniu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/haigongniu/haigongniu-audio-1.mp3"
@@ -768,7 +787,7 @@
       "isVip": false
     },
     "hajimi": {
-      "index": 48,
+      "index": 49,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/hajimi/hajimi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/hajimi/hajimi-audio-1.mp3",
@@ -784,7 +803,7 @@
       "isVip": false
     },
     "heishou": {
-      "index": 49,
+      "index": 50,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/heishou/heishou-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/heishou/heishou-audio-1.mp3",
@@ -800,7 +819,7 @@
       "isVip": false
     },
     "hjf": {
-      "index": 50,
+      "index": 51,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/hjf/hjf-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/hjf/hjf-audio.mp3"
@@ -815,7 +834,7 @@
       "isVip": false
     },
     "huicheng": {
-      "index": 51,
+      "index": 52,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/huicheng/huicheng-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/huicheng/huicheng-audio-1.mp3"
@@ -830,7 +849,7 @@
       "isVip": false
     },
     "jiguang": {
-      "index": 52,
+      "index": 53,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/jiguang/jiguang-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/jiguang/jiguang-audio-1.mp3"
@@ -845,7 +864,7 @@
       "isVip": false
     },
     "jurangan": {
-      "index": 53,
+      "index": 54,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/jurangan/jurangan-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/jurangan/jurangan-audio-1.mp3"
@@ -860,7 +879,7 @@
       "isVip": false
     },
     "jushiguai": {
-      "index": 54,
+      "index": 55,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/jushiguai/jushiguai-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/jushiguai/jushiguai-audio-1.mp3"
@@ -875,7 +894,7 @@
       "isVip": false
     },
     "jvfufu": {
-      "index": 55,
+      "index": 56,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/jvfufu/jvfufu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/jvfufu/jvfufu-audio-1.mp3"
@@ -890,7 +909,7 @@
       "isVip": false
     },
     "kai": {
-      "index": 56,
+      "index": 57,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kai/kai-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kai/kai-audio-1.mp3",
@@ -906,7 +925,7 @@
       "isVip": false
     },
     "kangshen": {
-      "index": 57,
+      "index": 58,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kangshen/kangshen-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kangshen/kangshen-audio-1.mp3",
@@ -927,7 +946,7 @@
       "isVip": false
     },
     "kenan": {
-      "index": 58,
+      "index": 59,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kenan/kenan-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kenan/kenan-audio.mp3"
@@ -942,7 +961,7 @@
       "isVip": false
     },
     "kg": {
-      "index": 59,
+      "index": 60,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kg/kg-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kg/kg-audio-1.mp3",
@@ -958,7 +977,7 @@
       "isVip": false
     },
     "khdxs": {
-      "index": 60,
+      "index": 61,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/khdxs/khdxs-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/khdxs/khdxs-audio.mp3"
@@ -973,7 +992,7 @@
       "isVip": false
     },
     "kongcheng": {
-      "index": 61,
+      "index": 62,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kongcheng/kongcheng-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kongcheng/kongcheng-audio-1.mp3",
@@ -990,7 +1009,7 @@
       "isVip": false
     },
     "kongqijita": {
-      "index": 62,
+      "index": 63,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kongqijita/kongqijita-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kongqijita/kongqijita-audio-1.mp3"
@@ -1005,7 +1024,7 @@
       "isVip": false
     },
     "kongqirinai": {
-      "index": 63,
+      "index": 64,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/kongqirinai/kongqirinai-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/kongqirinai/kongqirinai-audio-1.mp3",
@@ -1028,7 +1047,7 @@
       "isVip": false
     },
     "laonainai": {
-      "index": 64,
+      "index": 65,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/laonainai/laonainai-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/laonainai/laonainai-audio-1.mp3",
@@ -1043,8 +1062,23 @@
       "playMode": 1,
       "isVip": false
     },
+    "laoshuwu": {
+      "index": 66,
+      "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/laoshuwu/laoshuwu-icon.png",
+      "audioUrls": [
+        "https://MinimumBubble11.github.io/Heihade_music/laoshuwu/laoshuwu-audio.mp3"
+      ],
+      "name": "老鼠舞",
+      "description": "",
+      "category": "抽象",
+      "author": "热心网友",
+      "vibrationDuration": 0,
+      "debounceTime": 0,
+      "playMode": 1,
+      "isVip": false
+    },
     "ldzj": {
-      "index": 65,
+      "index": 67,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/ldzj/ldzj-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ldzj/ldzj-audio-1.mp3",
@@ -1060,7 +1094,7 @@
       "isVip": false
     },
     "leitingdw": {
-      "index": 66,
+      "index": 68,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/leitingdw/leitingdw-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/leitingdw/leitingdw-audio-1.mp3"
@@ -1075,7 +1109,7 @@
       "isVip": false
     },
     "lightsaber": {
-      "index": 67,
+      "index": 69,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/lightsaber/lightsaber-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/lightsaber/lightsaber-audio.mp3"
@@ -1090,7 +1124,7 @@
       "isVip": false
     },
     "lz": {
-      "index": 68,
+      "index": 70,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/lz/lz-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/lz/lz-audio-1.mp3",
@@ -1109,7 +1143,7 @@
       "isVip": false
     },
     "m16a4": {
-      "index": 69,
+      "index": 71,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/m16a4/m16a4-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/m16a4/m16a4-audio-1.mp3"
@@ -1124,7 +1158,7 @@
       "isVip": false
     },
     "magic": {
-      "index": 70,
+      "index": 72,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/magic/magic-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/magic/magic-audio.mp3"
@@ -1139,7 +1173,7 @@
       "isVip": false
     },
     "manbo": {
-      "index": 71,
+      "index": 73,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/manbo/manbo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/manbo/manbo-audio-1.mp3",
@@ -1155,7 +1189,7 @@
       "isVip": false
     },
     "manboo": {
-      "index": 72,
+      "index": 74,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/manboo/manboo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/manboo/manboo-audio-1.mp3",
@@ -1171,7 +1205,7 @@
       "isVip": false
     },
     "mc-anvil": {
-      "index": 73,
+      "index": 75,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-anvil/mc-anvil-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-anvil/mc-anvil-audio-1.mp3",
@@ -1187,7 +1221,7 @@
       "isVip": false
     },
     "mc-bottle": {
-      "index": 74,
+      "index": 76,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-bottle/mc-bottle-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-bottle/mc-bottle-audio-1.mp3",
@@ -1203,7 +1237,7 @@
       "isVip": false
     },
     "mc-chest": {
-      "index": 75,
+      "index": 77,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-chest/mc-chest-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-chest/mc-chest-audio-1.mp3",
@@ -1219,7 +1253,7 @@
       "isVip": false
     },
     "mc-door": {
-      "index": 76,
+      "index": 78,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-door/mc-door-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-door/mc-door-audio-1.mp3",
@@ -1235,7 +1269,7 @@
       "isVip": false
     },
     "mc-eat": {
-      "index": 77,
+      "index": 79,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-eat/mc-eat-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-eat/mc-eat-audio-1.mp3",
@@ -1251,7 +1285,7 @@
       "isVip": false
     },
     "mc-fence-gate": {
-      "index": 78,
+      "index": 80,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-fence-gate/mc-fence-gate-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-fence-gate/mc-fence-gate-audio-1.mp3",
@@ -1267,7 +1301,7 @@
       "isVip": false
     },
     "mc-hit": {
-      "index": 79,
+      "index": 81,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-hit/mc-hit-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-hit/mc-hit-audio-1.mp3",
@@ -1284,7 +1318,7 @@
       "isVip": false
     },
     "mc-hit-old": {
-      "index": 80,
+      "index": 82,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-hit-old/mc-hit-old-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-hit-old/mc-hit-old-audio-1.mp3"
@@ -1299,7 +1333,7 @@
       "isVip": false
     },
     "mc-shulker-box": {
-      "index": 81,
+      "index": 83,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-shulker-box/mc-shulker-box-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-shulker-box/mc-shulker-box-audio-1.mp3",
@@ -1315,7 +1349,7 @@
       "isVip": false
     },
     "mc-spear": {
-      "index": 82,
+      "index": 84,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-spear/mc-spear-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-spear/mc-spear-audio-1.mp3",
@@ -1331,7 +1365,7 @@
       "isVip": false
     },
     "mc-tnt": {
-      "index": 83,
+      "index": 85,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-tnt/mc-tnt-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-tnt/mc-tnt-audio-1.mp3",
@@ -1347,7 +1381,7 @@
       "isVip": false
     },
     "mc-totem": {
-      "index": 84,
+      "index": 86,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-totem/mc-totem-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-totem/mc-totem-audio-1.mp3"
@@ -1362,7 +1396,7 @@
       "isVip": false
     },
     "mc-trapdoor": {
-      "index": 85,
+      "index": 87,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-trapdoor/mc-trapdoor-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-trapdoor/mc-trapdoor-audio-1.mp3",
@@ -1378,7 +1412,7 @@
       "isVip": false
     },
     "mc-villager": {
-      "index": 86,
+      "index": 88,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/mc-villager/mc-villager-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mc-villager/mc-villager-audio-1.mp3",
@@ -1396,7 +1430,7 @@
       "isVip": false
     },
     "mhh": {
-      "index": 87,
+      "index": 89,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/mhh/mhh-audio-1.mp3",
@@ -1413,7 +1447,7 @@
       "isVip": false
     },
     "miaoqie": {
-      "index": 88,
+      "index": 90,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/miaoqie/miaoqie-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/miaoqie/miaoqie-audio-1.mp3"
@@ -1428,7 +1462,7 @@
       "isVip": false
     },
     "moshujiqiao": {
-      "index": 89,
+      "index": 91,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/moshujiqiao/moshujiqiao-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/moshujiqiao/moshujiqiao-audio-1.mp3",
@@ -1444,7 +1478,7 @@
       "isVip": false
     },
     "motuo": {
-      "index": 90,
+      "index": 92,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/motuo/motuo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/motuo/motuo-audio.mp3"
@@ -1459,7 +1493,7 @@
       "isVip": false
     },
     "muwu": {
-      "index": 91,
+      "index": 93,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/muwu/muwu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/muwu/muwu-audio-1.mp3",
@@ -1477,7 +1511,7 @@
       "isVip": false
     },
     "nailintangxiao": {
-      "index": 92,
+      "index": 94,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/nailintangxiao/nailintangxiao-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/nailintangxiao/nailintangxiao-audio-1.mp3"
@@ -1492,7 +1526,7 @@
       "isVip": false
     },
     "naiwa": {
-      "index": 93,
+      "index": 95,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/naiwa/naiwa-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/naiwa/naiwa-audio-1.mp3"
@@ -1507,7 +1541,7 @@
       "isVip": false
     },
     "niganma": {
-      "index": 94,
+      "index": 96,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/niganma/niganma-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/niganma/niganma-audio-1.mp3"
@@ -1522,7 +1556,7 @@
       "isVip": false
     },
     "ning": {
-      "index": 95,
+      "index": 97,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/ning/ning-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ning/ning-audio-1.mp3",
@@ -1539,7 +1573,7 @@
       "isVip": false
     },
     "oba": {
-      "index": 96,
+      "index": 98,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/oba/oba-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/oba/oba-audio-1.mp3"
@@ -1554,7 +1588,7 @@
       "isVip": false
     },
     "oh-my-god": {
-      "index": 97,
+      "index": 99,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/oh-my-god/oh-my-god-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/oh-my-god/oh-my-god-audio-1.mp3",
@@ -1571,7 +1605,7 @@
       "isVip": false
     },
     "ppq": {
-      "index": 98,
+      "index": 100,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ppq/ppq-audio.mp3"
@@ -1586,7 +1620,7 @@
       "isVip": false
     },
     "pydj": {
-      "index": 99,
+      "index": 101,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/pydj/pydj-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/pydj/pydj-audio.mp3"
@@ -1601,7 +1635,7 @@
       "isVip": false
     },
     "qianxia": {
-      "index": 100,
+      "index": 102,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/qianxia/qianxia-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/qianxia/qianxia-audio-1.mp3"
@@ -1616,7 +1650,7 @@
       "isVip": false
     },
     "qipashuiguo": {
-      "index": 101,
+      "index": 103,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/qipashuiguo/qipashuiguo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/qipashuiguo/qipashuiguo-audio-1.mp3"
@@ -1631,7 +1665,7 @@
       "isVip": false
     },
     "qj": {
-      "index": 102,
+      "index": 104,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/qj/qj-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/qj/qj-audio-1.mp3",
@@ -1649,7 +1683,7 @@
       "isVip": false
     },
     "quannengdzx": {
-      "index": 103,
+      "index": 105,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/quannengdzx/quannengdzx-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/quannengdzx/quannengdzx-audio-1.mp3",
@@ -1666,7 +1700,7 @@
       "isVip": false
     },
     "rabbit-tank": {
-      "index": 104,
+      "index": 106,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/rabbit-tank/rabbit-tank-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/rabbit-tank/rabbit-tank-audio-1.mp3",
@@ -1683,7 +1717,7 @@
       "isVip": false
     },
     "s1897": {
-      "index": 105,
+      "index": 107,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/s1897/s1897-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/s1897/s1897-audio-1.mp3"
@@ -1698,7 +1732,7 @@
       "isVip": false
     },
     "shenluotianzheng": {
-      "index": 106,
+      "index": 108,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/shenluotianzheng/shenluotianzheng-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/shenluotianzheng/shenluotianzheng-audio-1.mp3"
@@ -1713,7 +1747,7 @@
       "isVip": false
     },
     "shouliudan": {
-      "index": 107,
+      "index": 109,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/shouliudan/shouliudan-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/shouliudan/shouliudan-audio-1.mp3",
@@ -1729,7 +1763,7 @@
       "isVip": false
     },
     "shuiguoshaokao": {
-      "index": 108,
+      "index": 110,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/shuiguoshaokao/shuiguoshaokao-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/shuiguoshaokao/shuiguoshaokao-audio-1.mp3"
@@ -1744,7 +1778,7 @@
       "isVip": false
     },
     "shuiguozhazhi": {
-      "index": 109,
+      "index": 111,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/shuiguozhazhi/shuiguozhazhi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/shuiguozhazhi/shuiguozhazhi-audio-1.mp3"
@@ -1759,7 +1793,7 @@
       "isVip": false
     },
     "sjls": {
-      "index": 110,
+      "index": 112,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/sjls/sjls-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/sjls/sjls-audio.mp3"
@@ -1774,7 +1808,7 @@
       "isVip": false
     },
     "sksdzg": {
-      "index": 111,
+      "index": 113,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/sksdzg/sksdzg-audio.mp3"
@@ -1789,7 +1823,7 @@
       "isVip": false
     },
     "smnsrx": {
-      "index": 112,
+      "index": 114,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/smnsrx/smnsrx-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/smnsrx/smnsrx-audio-1.mp3"
@@ -1803,8 +1837,26 @@
       "playMode": 1,
       "isVip": false
     },
+    "suanlemejingguan": {
+      "index": 115,
+      "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/suanlemejingguan/suanlemejingguan-icon.png",
+      "audioUrls": [
+        "https://MinimumBubble11.github.io/Heihade_music/suanlemejingguan/suanlemejingguan-audio-1.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/suanlemejingguan/suanlemejingguan-audio-2.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/suanlemejingguan/suanlemejingguan-audio-3.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/suanlemejingguan/suanlemejingguan-audio-4.mp3"
+      ],
+      "name": "算了么警官",
+      "description": "谭警官",
+      "category": "搞笑",
+      "author": "热心网友",
+      "vibrationDuration": 0,
+      "debounceTime": 0,
+      "playMode": 1,
+      "isVip": false
+    },
     "sunuo": {
-      "index": 113,
+      "index": 116,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/sunuo/sunuo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/sunuo/sunuo-audio.mp3"
@@ -1819,7 +1871,7 @@
       "isVip": false
     },
     "surprisemdfk": {
-      "index": 114,
+      "index": 117,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/surprisemdfk/surprisemdfk-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/surprisemdfk/surprisemdfk-audio.mp3"
@@ -1834,7 +1886,7 @@
       "isVip": false
     },
     "tan": {
-      "index": 115,
+      "index": 118,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/tan/tan-audio.mp3"
@@ -1849,7 +1901,7 @@
       "isVip": false
     },
     "tomcat-laugh": {
-      "index": 116,
+      "index": 119,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/tomcat-laugh/tomcat-laugh-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/tomcat-laugh/tomcat-laugh-audio-1.mp3",
@@ -1865,7 +1917,7 @@
       "isVip": false
     },
     "tomcat-oh": {
-      "index": 117,
+      "index": 120,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/tomcat-oh/tomcat-oh-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/tomcat-oh/tomcat-oh-audio-1.mp3"
@@ -1880,7 +1932,7 @@
       "isVip": false
     },
     "toulan": {
-      "index": 118,
+      "index": 121,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/toulan/toulan-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/toulan/toulan-audio-1.mp3"
@@ -1895,7 +1947,7 @@
       "isVip": false
     },
     "tzzl": {
-      "index": 119,
+      "index": 122,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/tzzl/tzzl-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/tzzl/tzzl-audio-1.mp3",
@@ -1911,7 +1963,7 @@
       "isVip": false
     },
     "valorant": {
-      "index": 120,
+      "index": 123,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/valorant/valorant-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/valorant/valorant-audio-1.mp3",
@@ -1930,7 +1982,7 @@
       "isVip": false
     },
     "waga-jp": {
-      "index": 121,
+      "index": 124,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/waga-jp/waga-jp-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/waga-jp/waga-jp-audio-1.mp3"
@@ -1945,7 +1997,7 @@
       "isVip": false
     },
     "waibibabo": {
-      "index": 122,
+      "index": 125,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/waibibabo/waibibabo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/waibibabo/waibibabo-audio-1.mp3"
@@ -1960,7 +2012,7 @@
       "isVip": false
     },
     "wajueji": {
-      "index": 123,
+      "index": 126,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wajueji/wajueji-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wajueji/wajueji-audio-1.mp3"
@@ -1975,7 +2027,7 @@
       "isVip": false
     },
     "wanxiangtianyin": {
-      "index": 124,
+      "index": 127,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wanxiangtianyin/wanxiangtianyin-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wanxiangtianyin/wanxiangtianyin-audio-1.mp3"
@@ -1990,7 +2042,7 @@
       "isVip": false
     },
     "wbmb": {
-      "index": 125,
+      "index": 128,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wbmb/wbmb-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wbmb/wbmb-audio.mp3"
@@ -2005,7 +2057,7 @@
       "isVip": false
     },
     "weilongc4": {
-      "index": 126,
+      "index": 129,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/weilongc4/weilongc4-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/weilongc4/weilongc4-audio-1.mp3"
@@ -2020,7 +2072,7 @@
       "isVip": false
     },
     "wo": {
-      "index": 127,
+      "index": 130,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wo/wo-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wo/wo-audio-1.mp3",
@@ -2036,7 +2088,7 @@
       "isVip": false
     },
     "wooden-fish": {
-      "index": 128,
+      "index": 131,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wooden-fish/wooden-fish-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wooden-fish/wooden-fish-audio-1.mp3"
@@ -2051,7 +2103,7 @@
       "isVip": false
     },
     "wubiand": {
-      "index": 129,
+      "index": 132,
       "iconUrl": "",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wubiand/wubiand-audio-1.mp3"
@@ -2066,7 +2118,7 @@
       "isVip": false
     },
     "wula": {
-      "index": 130,
+      "index": 133,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wula/wula-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wula/wula-audio.mp3"
@@ -2081,7 +2133,7 @@
       "isVip": false
     },
     "wusaqi": {
-      "index": 131,
+      "index": 134,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wusaqi/wusaqi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wusaqi/wusaqi-audio.mp3"
@@ -2096,7 +2148,7 @@
       "isVip": false
     },
     "wutiaowu": {
-      "index": 132,
+      "index": 135,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/wutiaowu/wutiaowu-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/wutiaowu/wutiaowu-audio.mp3"
@@ -2111,7 +2163,7 @@
       "isVip": false
     },
     "xeggt": {
-      "index": 133,
+      "index": 136,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xeggt/xeggt-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xeggt/xeggt-audio-1.mp3",
@@ -2127,7 +2179,7 @@
       "isVip": false
     },
     "xiangji": {
-      "index": 134,
+      "index": 137,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiangji/xiangji-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xiangji/xiangji-audio.mp3"
@@ -2141,8 +2193,24 @@
       "playMode": 1,
       "isVip": false
     },
+    "xiangsuduijue": {
+      "index": 138,
+      "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiangsuduijue/xiangsuduijue-icon.png",
+      "audioUrls": [
+        "https://MinimumBubble11.github.io/Heihade_music/xiangsuduijue/xiangsuduijue-audio-1.mp3",
+        "https://MinimumBubble11.github.io/Heihade_music/xiangsuduijue/xiangsuduijue-audio-2.mp3"
+      ],
+      "name": "像素对决",
+      "description": "像素对决",
+      "category": "抽象",
+      "author": "热心网友",
+      "vibrationDuration": 0,
+      "debounceTime": 0,
+      "playMode": 1,
+      "isVip": false
+    },
     "xiangzhi": {
-      "index": 135,
+      "index": 139,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiangzhi/xiangzhi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xiangzhi/xiangzhi-audio.mp3"
@@ -2157,7 +2225,7 @@
       "isVip": false
     },
     "xiaohaige": {
-      "index": 136,
+      "index": 140,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiaohaige/xiaohaige-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xiaohaige/xiaohaige-audio-1.mp3",
@@ -2173,7 +2241,7 @@
       "isVip": false
     },
     "xinzhigang": {
-      "index": 137,
+      "index": 141,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xinzhigang/xinzhigang-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xinzhigang/xinzhigang-audio-1.mp3"
@@ -2188,7 +2256,7 @@
       "isVip": false
     },
     "xiongda-laugh": {
-      "index": 138,
+      "index": 142,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiongda-laugh/xiongda-laugh-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xiongda-laugh/xiongda-laugh-audio-1.mp3"
@@ -2202,8 +2270,23 @@
       "playMode": 1,
       "isVip": false
     },
+    "xiongda-mzxs": {
+      "index": 143,
+      "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiongda-mzxs/xiongda-mzxs-icon.png",
+      "audioUrls": [
+        "https://MinimumBubble11.github.io/Heihade_music/xiongda-mzxs/xiongda-mzxs-audio.mp3"
+      ],
+      "name": "熊大魔怔笑声",
+      "description": "谁能懂熊大的魔怔笑声啊",
+      "category": "抽象",
+      "author": "热心网友",
+      "vibrationDuration": 0,
+      "debounceTime": 0,
+      "playMode": 1,
+      "isVip": false
+    },
     "xiongda-qsbz": {
-      "index": 139,
+      "index": 144,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/xiongda-qsbz/xiongda-qsbz-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/xiongda-qsbz/xiongda-qsbz-audio-1.mp3"
@@ -2218,7 +2301,7 @@
       "isVip": false
     },
     "yemen": {
-      "index": 140,
+      "index": 145,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/yemen/yemen-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/yemen/yemen-audio-1.mp3",
@@ -2235,7 +2318,7 @@
       "isVip": false
     },
     "yingjichangkong": {
-      "index": 141,
+      "index": 146,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/yingjichangkong/yingjichangkong-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/yingjichangkong/yingjichangkong-audio-1.mp3"
@@ -2250,7 +2333,7 @@
       "isVip": false
     },
     "yiyi": {
-      "index": 142,
+      "index": 147,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/yiyi/yiyi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/yiyi/yiyi-audio-1.mp3"
@@ -2265,7 +2348,7 @@
       "isVip": false
     },
     "yudazui": {
-      "index": 143,
+      "index": 148,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/yudazui/yudazui-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/yudazui/yudazui-audio-1.mp3",
@@ -2282,7 +2365,7 @@
       "isVip": false
     },
     "yztf": {
-      "index": 144,
+      "index": 149,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/yztf/yztf-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/yztf/yztf-audio-1.mp3",
@@ -2301,7 +2384,7 @@
       "isVip": false
     },
     "zaihuoyh": {
-      "index": 145,
+      "index": 150,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zaihuoyh/zaihuoyh-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zaihuoyh/zaihuoyh-audio-1.mp3",
@@ -2318,7 +2401,7 @@
       "isVip": false
     },
     "zaiqi": {
-      "index": 146,
+      "index": 151,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zaiqi/zaiqi-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zaiqi/zaiqi-audio-1.mp3",
@@ -2335,7 +2418,7 @@
       "isVip": false
     },
     "zhencha": {
-      "index": 147,
+      "index": 152,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zhencha/zhencha-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zhencha/zhencha-audio-1.mp3",
@@ -2354,7 +2437,7 @@
       "isVip": false
     },
     "zhengbang": {
-      "index": 148,
+      "index": 153,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zhengbang/zhengbang-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zhengbang/zhengbang-audio-1.mp3"
@@ -2369,7 +2452,7 @@
       "isVip": false
     },
     "zhongdajiang": {
-      "index": 149,
+      "index": 154,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zhongdajiang/zhongdajiang-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zhongdajiang/zhongdajiang-audio-1.mp3",
@@ -2385,7 +2468,7 @@
       "isVip": false
     },
     "zhuzhil": {
-      "index": 150,
+      "index": 155,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zhuzhil/zhuzhil-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zhuzhil/zhuzhil-audio-1.mp3"
@@ -2400,7 +2483,7 @@
       "isVip": false
     },
     "ziwengt": {
-      "index": 151,
+      "index": 156,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/ziwengt/ziwengt-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/ziwengt/ziwengt-audio-1.mp3"
@@ -2415,7 +2498,7 @@
       "isVip": false
     },
     "zls": {
-      "index": 152,
+      "index": 157,
       "iconUrl": "https://MinimumBubble11.github.io/Heihade_img/zls/zls-icon.png",
       "audioUrls": [
         "https://MinimumBubble11.github.io/Heihade_music/zls/zls-audio-1.mp3",
